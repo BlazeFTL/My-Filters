@@ -886,7 +886,7 @@ down.fast-down.com##[title="Premium Download"]
 down.fast-down.com##.row > center > .create
 
 ! Psa Final Links
-!*$script,domain=get-to.link,redirect-rule=noopjs
+!*$script,redirect-rule=noopjs,domain=get-to.link
 get-to.link##+js(rmnt, script, fstatic)
 get-to.link##.rev-container, #loading-overlay, #topbnr, [href*="clicknupload."], [href*="usersdrive"], [href*="ddownload"], [href*="nitroflare"], [href*="katfile"], [href*="fileserve.com"]
 
