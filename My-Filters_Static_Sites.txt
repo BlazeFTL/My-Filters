@@ -45,6 +45,10 @@ reddit.com###comment-tree:style(margin-top: initial ! important;)
 ! Reddit Ban Nag
 www.reddit.com##.box-border.px-md.mt-xs.xl\:max-w-container-xl.m-auto.l\:max-w-container-l.w-100
 www.reddit.com##alert-controller
+! Fix Blank White Space Under Post
+www.reddit.com##[data-aspect-ratio-container] shreddit-media-lightbox-listener:style(display: contents !important)
+www.reddit.com##[data-aspect-ratio-container] .media-lightbox-img:style(height: 100% !important; max-height: none !important)
+www.reddit.com##[data-aspect-ratio-container] img[data-post-media-primary]:style(height: 100% !important; width: 100% !important; object-fit: contain !important)
 !https://ublockorigin.github.io/uAssets/update-lists.html?listkeys=ublock-filters&manual=1
 
 ! Remove Exact Telegram Message
