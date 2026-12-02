@@ -1,5 +1,6 @@
 ! Title: BlazeFTL - My Filters
 ! Last modified: %timestamp%
+! Expires: 6 hours
 ! Description: Personal filters of BlazeFTL for uBlock Origin
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
 ! Homepage: https://github.com/BlazeFTL/My-Filters
@@ -650,7 +651,7 @@ anyrojgar.com##+js(trusted-click-element, #top_nav)
 
 ! 2022-08-06 cinevood.vip
 1cinevood.*,cinevood.*###site-footer, [href$="/web-series/"] > .glow-on-hover, [href$="/punjabi/"] > .glow-on-hover, .breadcrumb, .thecategory, #sidebar, #commentsAdd, .aligncenter.wp-image-95.size-full, .clearfix.rrssb-buttons, [href="/how-to-download/"], .thecomment, .related-posts, hr, [href*="pogoplex.com"], [href*="apkpure.com"]
-1cinevood.*,cinevood.*##.cvfaq-wrap, .alert-danger.alert, .entry-content.mark-links.box.post-single-content > center, .cv-card-branding-notice.cv-card-box, .cv-card-download-info.cv-card-box, .rank-math-breadcrumb
+1cinevood.*,cinevood.*##.cvfaq-wrap, .alert-danger.alert, .entry-content.mark-links.box.post-single-content > center, .cv-card-branding-notice.cv-card-box, .cv-card-download-info.cv-card-box, .rank-math-breadcrumb, ##.cvfaq-wrap, .alert-danger.alert, .entry-content.mark-links.box.post-single-content > center, .cv-card-branding-notice.cv-card-box, .cv-card-download-info.cv-card-box, .rank-math-breadcrumb
 1cinevood.*,cinevood.*##p:has-text(/Mobile/tab|Provide You Super/)
 1cinevood.*,cinevood.*##article.excerpt.latestPost:has-text(/(?!.*\+).*?(Marathi|Gujarati|Asia Cup|Punjabi)\b.*/)
 !1cinevood.*,cinevood.*##h6:has-text(/720p|480p/)
