@@ -1453,6 +1453,7 @@ farsroid.com##.site-header:style(top: initial! important;)
 ! Bottom Banner
 4pda.to##*:has(a[href^="/20"]:not([href*="_"]) > img):matches-css(position: /^(fixed|sticky)$/)
 4pda.to###logostrip:style(height: initial ! important)
+4pda.to##body[itemtype="http://schema.org/WebPage"] > *:nth-child(3) > *:nth-child(1) > a[target="_blank"] > img[border="0"]
 
 ! Aug 9, 2025 https://en.softonic.com
 softonic.com##+js(nano-stb, /.?/, *)
